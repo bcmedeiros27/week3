@@ -1,0 +1,63 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.box {
+  background-color: lightgray;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  text-align: center;
+}
+
+.small {
+  width: 200px;
+  height: 120px;
+}
+
+.medium {
+  width: 300px;
+  height: 180px;
+}
+
+.large {
+  width: 400px;
+  height: 240px;
+}
+
+
+.text {
+  margin: 0;
+}
+
+.text.small {
+  font-size: 14px;
+}
+
+.text.medium {
+  font-size: 20px;
+}
+
+.text.large {
+  font-size: 28px;
+}
+
+
+.button {
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
