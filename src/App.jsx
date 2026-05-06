@@ -11,7 +11,7 @@ function MyAwesomeComponent() {
   return (
     <Box size="medium">
       <Text size="medium" color="blue">
-        My Awesome Component
+        My really Awesome Component
       </Text>
 
       <Button color="blue" onClick={showAlert}>
